@@ -5,7 +5,7 @@ export function roleGuard(to: RouteLocationNormalized) {
   const user = getCurrentUser();
 
   if (!user.isAuthenticated) {
-    return '/login';
+    return '/forbidden';
   }
 
   const requiredRole = to.meta.roles as Role | undefined;

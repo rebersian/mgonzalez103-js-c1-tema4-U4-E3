@@ -5,6 +5,7 @@ import type { Role } from '../services/user.service';
 import GuestView from '../views/GuestView.vue';
 import AdminConfig from '../views/AdminConfig.vue';
 import EditorPanel from '../views/EditorPanel.vue';
+import ForbiddenPage from '../views/ForbiddenPage.vue';
 import { roleGuard } from '@/guards/roleGuard';
 
 const routes = [
@@ -12,6 +13,11 @@ const routes = [
     path: '/',
     name: 'home',
     component: GuestView,
+  },
+  {
+    path: '/forbidden',
+    name: 'forbidden',
+    component: ForbiddenPage,
   },
   {
     path: '/admin/config',
